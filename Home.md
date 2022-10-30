@@ -8,7 +8,7 @@ Communication with the inverters is done either via TCP or RS485 sockets. Serial
 
 HF2211 Wifi adapters are also supported.
 
-Currently, external data sources can also be read out, such as openweather (weather data), awattar (electricity price exchange) or solar prognosis (yield prognosis).
+Currently, external data sources can also be read out, such as openweather (weather data), awattar (electricity price exchange) or solarprognose (yield prognosis).
 
 During configuration, an activity window can be created for each unit to be read out, where it is specified exactly from when to when and in which interval this unit is active (e.g. from 05:00 to 22:30 every 5 seconds). Furthermore, the forwarding of the read-out data can be influenced and forwarded to various databases as well as MQTT clients.
 
@@ -16,7 +16,7 @@ The individual device specifications are stored in json files; you can easily ad
 
 `solarreader` tests at startup if there are user specific files and uses them instead of the supplied ones.
 
-The device specifications contains three sections:
+## The device specifications contains three sections:
 
 ### Devicefields
 fields based on the manufacturer specification. These are among others name, register address, length, type, unit. You can also enter a factor if you want to convert the unit directly during the readout (kilowatt to watt).
